@@ -1,5 +1,1 @@
 Welcome to the LaTex-notes-Template wiki!
-![template_page-0001](https://github.com/liamannor/LaTex-notes-Template/assets/84834204/790ec553-0ee8-4dc5-8615-a14b3bab6dba)
-![template_page-0002](https://github.com/liamannor/LaTex-notes-Template/assets/84834204/3a1aea73-bd68-4723-8d70-48f25134e478)
-![template_page-0003](https://github.com/liamannor/LaTex-notes-Template/assets/84834204/7d24c793-e911-44a1-8f93-34529540b696)
-![template_page-0004](https://github.com/liamannor/LaTex-notes-Template/assets/84834204/b875ba2f-9117-4013-b8b6-93464acf937a)
